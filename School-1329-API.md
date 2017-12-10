@@ -1,6 +1,8 @@
 # About
 
-API for School 1329 App.
+School 1329 API. 
+
+Used for temporary password generation, user registration and events creation.
 
 Url: https://school-1329.herokuapp.com
 
