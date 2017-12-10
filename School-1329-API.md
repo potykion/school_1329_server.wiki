@@ -55,3 +55,29 @@ curl -X POST \
 }
 ```
 
+## POST: /api/users/register
+
+Validate password value and level, create user with username on success.
+
+**Parameters:**
+- _value_ - password value
+- _level_ - password level (1 - student, 2 - teacher)
+- _username_ - user name
+
+**Example request:**
+```
+curl -X POST \
+  https://school-1329.herokuapp.com/api/users/register \
+  -F value=HGy2LdYN \
+  -F level=1 \
+  -F username=pocan
+```
+
+**Example response:**
+```
+{
+    "username": "pocan",
+    "level": 1
+}
+```
+
