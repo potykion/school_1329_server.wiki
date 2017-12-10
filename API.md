@@ -2,10 +2,12 @@ Welcome to the School 1329 API!
 
 ## POST: /api/users/generate_password
 
+Generate temporary password with given date and level.
+
 **Parameters:**
 
-- _expiration_date_ - expiration date of password in UTC
-- _level_ - level of password (1 - student, 2 - teacher)
+- _expiration_date_ - password expiration date (in UTC)
+- _level_ - password level (1 - student, 2 - teacher)
 
 **Example request:**
 
@@ -24,3 +26,26 @@ curl -X POST \
     "level": 1
 }
 ```
+## POST: /api/users/validate_password
+
+Validate temporary password by given value and level.
+
+**Parameters:**
+- _value_ - password value
+- _level_ - password level (1 - student, 2 - teacher)
+
+**Example request:**
+```
+curl -X POST \
+  https://school-1329.herokuapp.com/api/users/validate_password \
+  -F value=HGy2LdYN \
+  -F level=1
+```
+
+**Example response:**
+```
+{
+    "valid": true
+}
+```
+
