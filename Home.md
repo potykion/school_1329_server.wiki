@@ -1,6 +1,6 @@
 # About
 
-School 1329 Server used for password generation, user registration, events creation and more.
+School 1329 Server is used for password generation, user registration, events creation and more.
 
 **Base url:** https://school-1329.herokuapp.com
 
