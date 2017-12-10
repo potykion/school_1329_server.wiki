@@ -2,7 +2,7 @@
 
 School 1329 API used for temporary password generation, user registration, events creation and more.
 
-Base url: https://school-1329.herokuapp.com
+**Base url:** https://school-1329.herokuapp.com
 
 # Methods
 
