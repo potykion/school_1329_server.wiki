@@ -81,3 +81,25 @@ curl -X POST \
 }
 ```
 
+## POST: /api/users/generate_admin_password
+
+Generate password for admin page for given teacher.
+
+**Parameters:**
+
+- _username_ - teacher user name
+
+**Example request:**
+
+```
+curl -X POST \
+  https://school-1329.herokuapp.com/api/users/generate_admin_password \
+  -F username=ychitel
+```
+
+**Example response:**
+```
+{
+    "password": "FxebNTEx"
+}
+```
