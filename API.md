@@ -1,4 +1,6 @@
 Welcome to the School 1329 API!
+Url: https://school-1329.herokuapp.com
+
 
 ## POST: /api/users/generate_password
 
