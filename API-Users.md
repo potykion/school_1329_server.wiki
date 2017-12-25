@@ -20,7 +20,7 @@ Name | Description
 Name | Description
 --- | ---
 **expiration_date** | password expiration date (in UTC)
-**value** | password value
+**password_value** | password value
 **level** | password level (1 - student, 2 - teacher)
 
 ### Example request
@@ -36,7 +36,7 @@ curl -X POST \
 ```
 {
     "expiration_date": "2017-12-18T12:00:00Z",
-    "value": "HGy2LdYN",
+    "password_value": "HGy2LdYN",
     "level": 1
 }
 ```
@@ -49,7 +49,7 @@ Validate temporary password by given value and level.
 Name | Description
 --- | ---
 **level** | password level (1 - student, 2 - teacher)
-**value** | password value
+**password_value** | password value
 
 ### Response fields
 
@@ -61,7 +61,7 @@ Name | Description
 ```
 curl -X POST \
   https://school-1329.herokuapp.com/api/users/validate_password \
-  -F value=HGy2LdYN \
+  -F password_value=HGy2LdYN \
   -F level=1
 ```
 
@@ -80,7 +80,7 @@ Validate password value and level, create user with username on success.
 
 Name | Description
 --- | ---
-**value** | password value
+**password_value** | password value
 **level** | user level (1 - student, 2 - teacher)
 **username** | user name
 
@@ -95,7 +95,7 @@ Name | Description
 ```
 curl -X POST \
   https://school-1329.herokuapp.com/api/users/register \
-  -F value=HGy2LdYN \
+  -F password_value=HGy2LdYN \
   -F level=1 \
   -F username=pocan
 ```
@@ -124,7 +124,7 @@ Name | Description
 
 Name | Description
 --- | ---
-**password** | generated password
+**password_value** | generated password
 
 ### Example request
 
@@ -137,6 +137,6 @@ curl -X POST \
 ### Example response
 ```
 {
-    "password": "FxebNTEx"
+    "password_value": "FxebNTEx"
 }
 ```
