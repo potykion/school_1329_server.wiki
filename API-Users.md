@@ -1,33 +1,33 @@
 # Info
 
-Methods for passwords generation and user creation.
+Methods for registration code creation and user registration.
 
 # Methods
 
-## /api/users/generate_password
+## /api/users/create_code
 
-Generate temporary password with given date and level.
+Create registration code with given date and level.
 
 ### Request fields
 
 Name | Description
 --- | ---
-**expiration_date** | password expiration date (in UTC)
-**level** | password level (1 - student, 2 - teacher)
+**expiration_date** | registration code expiration date (in UTC)
+**level** | registration code level (1 - student, 2 - teacher)
 
 ### Response fields
 
 Name | Description
 --- | ---
-**expiration_date** | password expiration date (in UTC)
-**password_value** | password value
-**level** | password level (1 - student, 2 - teacher)
+**expiration_date** | registration code expiration date (in UTC)
+**code** | registration code value
+**level** | registration  level (1 - student, 2 - teacher)
 
 ### Example request
 
 ```
 curl -X POST \
-  https://school-1329.herokuapp.com/api/users/generate_password \
+  https://school-1329.herokuapp.com/api/users/create_code \
   -F expiration_date=2017-12-18T12:00:00 \
   -F level=1
 ```
@@ -36,39 +36,39 @@ curl -X POST \
 ```
 {
     "expiration_date": "2017-12-18T12:00:00Z",
-    "password_value": "HGy2LdYN",
+    "code": "HGy2LdYN",
     "level": 1
 }
 ```
-## /api/users/validate_password
+## /api/users/check_code
 
-Validate temporary password by given value and level.
+Check registration code by given value and level.
 
 ### Request fields
 
 Name | Description
 --- | ---
-**level** | password level (1 - student, 2 - teacher)
-**password_value** | password value
+**level** | registration code level (1 - student, 2 - teacher)
+**code** | registration code value
 
 ### Response fields
 
 Name | Description
 --- | ---
-**valid** | true if password is valid, false otherwise
+**correct** | true if code is correct, false otherwise
 
 ### Example request
 ```
 curl -X POST \
-  https://school-1329.herokuapp.com/api/users/validate_password \
-  -F password_value=HGy2LdYN \
+  https://school-1329.herokuapp.com/api/users/check_code \
+  -F code=HGy2LdYN \
   -F level=1
 ```
 
 ### Example response
 ```
 {
-    "valid": true
+    "correct": true
 }
 ```
 
@@ -105,38 +105,5 @@ curl -X POST \
 {
     "username": "pocan",
     "level": 1
-}
-```
-
-
-## /api/users/generate_admin_password
-
-Generate password for admin page for given teacher.
-
-
-### Request fields
-
-Name | Description
---- | ---
-**username** | user name
-
-### Response fields 
-
-Name | Description
---- | ---
-**password_value** | generated password
-
-### Example request
-
-```
-curl -X POST \
-  https://school-1329.herokuapp.com/api/users/generate_admin_password \
-  -F username=ychitel
-```
-
-### Example response
-```
-{
-    "password_value": "FxebNTEx"
 }
 ```
