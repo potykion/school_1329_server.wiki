@@ -20,16 +20,13 @@ Name | Description
 Name | Description
 --- | ---
 **expiration_date** | registration code expiration date (in UTC)
-**code** | registration code value
+**code** | registration code value generated randomly
 **level** | registration  level (1 - student, 2 - teacher)
 
 ### Example request
 
 ```
-curl -X POST \
-  https://school-1329-server.appspot.com/api/users/create_code \
-  -F expiration_date=2017-12-18T12:00:00 \
-  -F level=1
+curl -X POST https://school-1329-server.appspot.com/api/users/create_code -F expiration_date=2017-12-18T12:00:00 -F level=1
 ```
 
 ### Example response 
@@ -59,10 +56,7 @@ Name | Description
 
 ### Example request
 ```
-curl -X POST \
-  https://school-1329-server.appspot.com/api/users/check_code \
-  -F code=HGy2LdYN \
-  -F level=1
+curl -X POST https://school-1329-server.appspot.com/api/users/check_code -F code=HGy2LdYN -F level=1
 ```
 
 ### Example response
@@ -93,11 +87,7 @@ Name | Description
 
 ### Example request
 ```
-curl -X POST \
-  https://school-1329-server.appspot.com/api/users/register \
-  -F password_value=HGy2LdYN \
-  -F level=1 \
-  -F username=pocan
+curl -X POST https://school-1329-server.appspot.com/api/users/register -F password_value=HGy2LdYN -F level=1 -F username=pocan
 ```
 
 ### Example response
