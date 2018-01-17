@@ -2,6 +2,8 @@
 
 School 1329 Server is used for registration code generation, user registration, events creation and more.
 
+API requirements can be found [here](https://docs.google.com/document/d/1U416C0ZFSe9_fd1c0a17ZRZ5n9iF6L5hXCzhCVqJKSE/edit?usp=sharing).
+
 **Base url:** https://school-1329-server.appspot.com
 
 # Methods
