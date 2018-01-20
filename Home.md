@@ -14,4 +14,5 @@ Methods for registration code creation and user registration.
 
 - [/api/users/create_code](https://github.com/potykion/school_1329_server/wiki/API-Users#apiuserscreate_code) - Create registration code with given date and level
 - [/api/users/check_code](https://github.com/potykion/school_1329_server/wiki/API-Users#apiuserscheck_code) - Check registration code by given value and level
-- [/api/users/register](https://github.com/potykion/school_1329_server/wiki/API-Users#apiusersregister) - Validate password value and level, create user with username
+- [/api/users/register](https://github.com/potykion/school_1329_server/wiki/API-Users#apiusersregister) - Validate registration code and level, create user with username and password.
+
