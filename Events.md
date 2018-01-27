@@ -54,7 +54,7 @@ curl -X GET \
 ]
 ```
 
-## POST /api/groups
+## POST /api/events
 
 Create new event.
 
