@@ -4,7 +4,7 @@ Methods for registration code creation and user registration.
 
 # Methods
 
-## /api/users/create_code
+## POST /api/users/create_code
 
 Create registration code with given date and level.
 
@@ -34,7 +34,7 @@ curl -X POST https://school-1329-server.appspot.com/api/users/create_code -F exp
 }
 ```
 
-## /api/users/check_code
+## POST /api/users/check_code
 
 Check registration code by given value and level.
 
@@ -63,7 +63,7 @@ curl -X POST https://school-1329-server.appspot.com/api/users/check_code -F code
 }
 ```
 
-## /api/users/register
+## POST /api/users/register
 
 Validate registration code and level, create user with username and password.
 
@@ -94,7 +94,7 @@ curl -X POST https://school-1329-server.appspot.com/api/users/register -F level=
 }
 ```
 
-## /api/users/login
+## POST /api/users/login
 
 Validate username and password, return user token.
 
