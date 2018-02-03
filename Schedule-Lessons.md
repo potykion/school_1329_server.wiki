@@ -121,7 +121,7 @@ curl -X PUT \
 
 ## DELETE /api/schedule_lessons/{id}
 
-Delete subject with {id}.
+Delete subject lesson with {id}.
 
 ### Request headers
 
