@@ -1,3 +1,9 @@
+# URGENT
+
+SERVER IS DISABLED DUE TO GCP TRIAL END
+
+NEW SERVER WILL BE AVAILABLE AT THE WEEKEND
+
 # About
 
 School 1329 Server is used for registration code generation, user registration, events creation and more.
