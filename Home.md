@@ -54,7 +54,9 @@ Methods for events CRUD.
 - [POST /api/events](https://github.com/potykion/school_1329_server/wiki/Events#post-apievents) - Create new event.
 - [PUT /api/events/{id}](https://github.com/potykion/school_1329_server/wiki/Events#put-apieventsid) - Update event with {id}.
 - [DELETE /api/events/{id}](https://github.com/potykion/school_1329_server/wiki/Events#delete-apieventsid) - Delete event with {id}.
-- [GET /api/events/user_events](https://github.com/potykion/school_1329_server/wiki/Events#get-apieventsuser_events) - List user events.
+- [GET /api/events/user_events](https://github.com/potykion/school_1329_server/wiki/Events#get-apieventsuser_entered_events) - List events where user participates.
+- [GET /api/events/user_events](https://github.com/potykion/school_1329_server/wiki/Events#get-apieventsuser_created_events) - List events which created by user.
+
 
 ## Event Comments
 
@@ -83,5 +85,3 @@ Methods for schedule lessons CRUD and schedule listing.
 - [PUT /api/schedule_lessons/{id}](https://github.com/potykion/school_1329_server/wiki/Schedule-Lessons#put-apischedule_lessonsid) - Update subject with {id}.
 - [DELETE /api/schedule_lessons/{id}](https://github.com/potykion/school_1329_server/wiki/Schedule-Lessons#delete-apischedule_lessonsid) - Delete subject lesson with {id}.
 - [GET /api/schedule_lessons/user_schedule](https://github.com/potykion/school_1329_server/wiki/Schedule-Lessons#get-apischedule_lessonsuser_schedule) - List user schedule.
-
-
