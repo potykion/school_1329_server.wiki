@@ -94,4 +94,4 @@ Methods for notifications CRUD.
 - [POST /api/notifications](https://github.com/potykion/school_1329_server/wiki/Notifications#post-apinotifications) - Create new notification.
 - [PUT /api/notifications/{id}](https://github.com/potykion/school_1329_server/wiki/Notifications#put-apinotificationsid) - Update notification with {id}.
 - [GET /api/notifications/list_sent_notifications](https://github.com/potykion/school_1329_server/wiki/Notifications#get-apinotificationslist_sent_notifications) - List notification that already sent.
-- [GET /api/notifications/list_created_notifications](https://github.com/potykion/school_1329_server/wiki/Notifications#get-apinotificationslist_created_notitifications) - List notifications which created by user.
+- [GET /api/notifications/list_created_notifications](https://github.com/potykion/school_1329_server/wiki/Notifications#get-apinotificationslist_created_notifications) - List notifications which created by user.
