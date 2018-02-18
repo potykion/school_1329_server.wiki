@@ -1,6 +1,6 @@
 # Info
 
-Methods for event comments CRUD.
+Methods for event CRUD.
 
 # Methods
 
